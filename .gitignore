@@ -1,0 +1,6 @@
+# Compiled binaries (see nim.cfg: --outdir:bin)
+bin/
+
+# Nimble-generated files (recreated automatically by `nimble`)
+nimble.paths
+config.nims
